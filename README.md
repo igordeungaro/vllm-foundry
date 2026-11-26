@@ -109,3 +109,12 @@ If you use vLLM for your research, please cite our [paper](https://arxiv.org/abs
 ## Media Kit
 
 - If you wish to use vLLM's logo, please refer to [our media kit repo](https://github.com/vllm-project/media-kit)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [vllm-project/vllm](https://github.com/vllm-project/vllm), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Apache License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/vllm-project/vllm
